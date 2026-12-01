@@ -47,6 +47,7 @@
 | File | Purpose |
 |------|---------|
 | `voice/osiris-voice-core.md` | core voice DNA |
+| `voice/osiris-voice-quotes.md` | verified voice quotes |
 
 ## World
 
